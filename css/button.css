@@ -1,0 +1,41 @@
+.round-button {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 10;
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  padding: 0;
+  border: 0;
+  border-radius: 25px;
+  color: #fff;
+  box-shadow: inset 0 0.5px #d7f0ff, inset 0 -0.5px #a9c8f5;
+  background:
+    radial-gradient(circle at var(--x, 50%) var(--y, 50%),
+      rgb(255 255 255 / var(--light, 0)), transparent 50px),
+    #2f74e6;
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.back-button[hidden] {
+  display: none;
+}
+
+.back-button svg {
+  pointer-events: none; /* чтобы блик считался от самой кнопки */
+}
+
+.back-button:focus-visible {
+  outline: 3px solid #0071e3;
+  outline-offset: 3px;
+}
+
+.home-button {
+  left: auto;
+  right: 20px;
+}
